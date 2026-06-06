@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tournees"
+        android:title="Tournées" />
+    <item
+        android:id="@+id/nav_livraisons"
+        android:title="Livraisons" />
+    <item
+        android:id="@+id/nav_messages"
+        android:title="Messages" />
+    <item
+        android:id="@+id/nav_urgence"
+        android:title="Urgence" />
+    <item
+        android:id="@+id/nav_stats"
+        android:title="Stats" />
+    <item
+        android:id="@+id/nav_profil"
+        android:title="Profil" />
+</menu>
